@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+ themed icon (one color, tinted by the system): the orb with the voice wave cut out. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M54,30a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z M30,55 C38,46.5 46,46.5 54,54 C62,61.5 70,61.5 78,53 L78,55.8 C70,64.3 62,64.3 54,56.8 C46,49.3 38,49.3 30,57.8 Z" />
+</vector>

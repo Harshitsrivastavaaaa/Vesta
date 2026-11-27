@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- for talking to Vesta (speech recognition) -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Vesta's own web access: search, web pages, weather and news -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Android 11+ only lets apps see the speech services they declare here -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:label="Vesta"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MiniChat">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

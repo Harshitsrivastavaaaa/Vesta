@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LIGHT MODE icon: Mini's glass orb full of colored light, with a voice wave flowing through it,
+     resting on the pearl background with a soft shadow. Same orb as the dark-mode icon (drawable-night/).
+     Orb radius 24 sits well inside the 33dp safe zone. Preview: android/docs/icon_preview.html -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- soft contact shadow: a round blur squashed flat -->
+    <group android:pivotX="54" android:pivotY="81" android:scaleX="1" android:scaleY="0.22">
+        <path android:pathData="M54,81m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="54" android:centerY="81" android:gradientRadius="22">
+                    <item android:offset="0" android:color="#4D271A66" />
+                    <item android:offset="1" android:color="#00271A66" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- violet halo -->
+    <path android:pathData="M54,54m-35,0a35,35 0,1 1,70 0a35,35 0,1 1,-70 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="54" android:gradientRadius="35">
+                <item android:offset="0" android:color="#738B7BFF" />
+                <item android:offset="0.62" android:color="#428B7BFF" />
+                <item android:offset="1" android:color="#008B7BFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- ===== the orb: everything in this group is clipped to the sphere ===== -->
+    <group>
+        <clip-path android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+
+        <!-- deep indigo glass -->
+        <path android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="54" android:centerY="50" android:gradientRadius="26">
+                    <item android:offset="0" android:color="#FF3B2A92" />
+                    <item android:offset="0.6" android:color="#FF1B1254" />
+                    <item android:offset="1" android:color="#FF0A0626" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- clouds of colored light -->
+        <path android:pathData="M43,45m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="43" android:centerY="45" android:gradientRadius="20">
+                    <item android:offset="0" android:color="#F222E1FF" />
+                    <item android:offset="0.5" android:color="#7322E1FF" />
+                    <item android:offset="1" android:color="#0022E1FF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M62,47m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="62" android:centerY="47" android:gradientRadius="18">
+                    <item android:offset="0" android:color="#EB9B6BFF" />
+                    <item android:offset="0.5" android:color="#739B6BFF" />
+                    <item android:offset="1" android:color="#009B6BFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M63,64m-19,0a19,19 0,1 1,38 0a19,19 0,1 1,-38 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="63" android:centerY="64" android:gradientRadius="19">
+                    <item android:offset="0" android:color="#F2FF2D95" />
+                    <item android:offset="0.5" android:color="#80FF2D95" />
+                    <item android:offset="1" android:color="#00FF2D95" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M42,65m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="42" android:centerY="65" android:gradientRadius="12">
+                    <item android:offset="0" android:color="#CCFFA81F" />
+                    <item android:offset="1" android:color="#00FFA81F" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- bright core -->
+        <path android:pathData="M53,53m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="53" android:centerY="53" android:gradientRadius="10">
+                    <item android:offset="0" android:color="#8CF5F3FF" />
+                    <item android:offset="1" android:color="#00F5F3FF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- light bouncing back up along the bottom of the glass -->
+        <path android:pathData="M56,84m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="56" android:centerY="84" android:gradientRadius="20">
+                    <item android:offset="0.55" android:color="#8CFF7AD9" />
+                    <item android:offset="1" android:color="#00FF7AD9" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- the voice wave: a wide soft glow, a cyan echo and a bright white ribbon -->
+        <path android:pathData="M30,53.5 C38,44.5 46,44.5 54,52.5 C62,60.5 70,60.5 78,51.5 L78,57.3 C70,66.3 62,66.3 54,58.3 C46,50.3 38,50.3 30,59.3 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="30" android:startY="54" android:endX="78" android:endY="54">
+                    <item android:offset="0" android:color="#00FFFFFF" />
+                    <item android:offset="0.5" android:color="#47FFFFFF" />
+                    <item android:offset="1" android:color="#00FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M30,58 C38,51 46,51 54,57 C62,63 70,63 78,57 L78,59.4 C70,65.4 62,65.4 54,59.4 C46,53.4 38,53.4 30,60.4 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="30" android:startY="54" android:endX="78" android:endY="54">
+                    <item android:offset="0" android:color="#007DF0FF" />
+                    <item android:offset="0.5" android:color="#997DF0FF" />
+                    <item android:offset="1" android:color="#007DF0FF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M30,55 C38,46.5 46,46.5 54,54 C62,61.5 70,61.5 78,53 L78,55.8 C70,64.3 62,64.3 54,56.8 C46,49.3 38,49.3 30,57.8 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="30" android:startY="54" android:endX="78" android:endY="54">
+                    <item android:offset="0" android:color="#00FFFFFF" />
+                    <item android:offset="0.5" android:color="#F2FFFFFF" />
+                    <item android:offset="1" android:color="#00FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- darker edge, so it reads as a ball -->
+        <path android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="54" android:centerY="54" android:gradientRadius="24">
+                    <item android:offset="0.68" android:color="#0005030F" />
+                    <item android:offset="1" android:color="#9905030F" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- soft specular highlight: a round glow stretched sideways -->
+        <group android:pivotX="46" android:pivotY="41.5" android:scaleX="1.75" android:scaleY="1">
+            <path android:pathData="M46,41.5m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="radial" android:centerX="46" android:centerY="41.5" android:gradientRadius="7">
+                        <item android:offset="0" android:color="#D9FFFFFF" />
+                        <item android:offset="1" android:color="#00FFFFFF" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+        </group>
+    </group>
+
+    <!-- rim light -->
+    <path
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"
+        android:strokeWidth="0.8">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="34" android:startY="34" android:endX="74" android:endY="74">
+                <item android:offset="0" android:color="#CCFFFFFF" />
+                <item android:offset="0.45" android:color="#1AFFFFFF" />
+                <item android:offset="1" android:color="#99FF8AD8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,24 @@
+# Large or regenerable files stay out of version control.
+
+# Python
+__pycache__/
+*.pyc
+
+# minillm: regenerate with make_chat_data.py / prepare.py / train.py
+minillm/datasets/
+minillm/data/
+minillm/checkpoints/
+
+# downloaded models (see models/README.md for source and checksum)
+models/*.litertlm
+models/*.task
+
+# tool output
+logs/
+
+# android build output (android/.gitignore covers the rest)
+android/app/build/
+android/build/
+android/.gradle/
+android/.kotlin/
+android/local.properties
